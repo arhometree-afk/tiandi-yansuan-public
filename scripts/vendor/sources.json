@@ -1,0 +1,22 @@
+[
+  {
+    "repo": "jinchenma94/bazi-skill",
+    "path": "scripts/pai_pan.py",
+    "git_blob": "6d3780bb190eab8170e731a42548e5307aaa5ae0"
+  },
+  {
+    "repo": "jinchenma94/bazi-skill",
+    "path": "LICENSE",
+    "git_blob": "6a45b3aef472cda53e7dda4e13a5255813bb1d49"
+  },
+  {
+    "repo": "learnwithu/mingli-master",
+    "path": "scripts/calculate_chart.py",
+    "git_blob": "9dc902be2d86452f10ee239efe1200dbeafe9037"
+  },
+  {
+    "repo": "learnwithu/mingli-master",
+    "path": "LICENSE",
+    "git_blob": "a2d4a4e7f006c840f5bce1666b84d9420d935829"
+  }
+]

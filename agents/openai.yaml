@@ -1,0 +1,6 @@
+interface:
+  display_name: "天地演算"
+  short_description: "离线核对八字与紫微，解释格局、时间窗口和取用依据，区分盲测与回验"
+  default_prompt: "请用 $tiandi-yansuan 先区分我要核盘、解释还是回验，只问这次需要的资料。"
+policy:
+  allow_implicit_invocation: false

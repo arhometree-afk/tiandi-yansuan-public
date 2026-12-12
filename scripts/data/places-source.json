@@ -1,0 +1,14 @@
+{
+  "provider": "GeoNames",
+  "source": "https://download.geonames.org/export/dump/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "date_of_download": "2026-12-12",
+  "input_sha256": {
+    "cities15000.zip": "bbd1ce7d95df61a4e08dfeb1c17c5f52801639831f2e3f62e0c5885f565782a3",
+    "admin1CodesASCII.txt": "2e4867f5397acb056ea26377601b57af37cb4c81399770225018e9e439e91ad3"
+  },
+  "index_sha256": "372e209c0f66b8da0df7585a8e3b362521311474cd721040457edea0d0bf68c8",
+  "entries": 34275,
+  "CN_count": 2123,
+  "processing": "仅取城市与行政区标识、名称、经纬度、时区及类型。规范查询别名，补充部分中文地名。非官方边界或精确地点。"
+}
